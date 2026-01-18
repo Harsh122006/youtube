@@ -6,7 +6,7 @@ import google.generativeai as genai
 st.set_page_config(page_title="YouTube Lecture Notes Chatbot", layout="centered")
 
 # Gemini setup (API key will come from Streamlit Secrets)
-genai.configure(api_key=st.secrets["AIzaSyColeJd8zAeu5Ai8q_2owcR1GTtnzwbwtY"])
+genai.configure(api_key=st.secrets["GEMINI_API_KEY"])
 model = genai.GenerativeModel("gemini-pro")
 
 def extract_video_id(url):
